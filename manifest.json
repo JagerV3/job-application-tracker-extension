@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "Job Application Tracker",
+    "version": "1.2.0",
+    "description": "Extract and save JobsDB and LinkedIn job applications",
+    "permissions": [
+      "activeTab",
+      "scripting"
+    ],
+    "host_permissions": [
+      "https://script.google.com/*",
+      "https://script.googleusercontent.com/*"
+    ],
+    "background": {
+      "service_worker": "background.js",
+      "type": "module"
+    },
+    "action": {
+      "default_title": "Save Job Application"
+    }
+  }

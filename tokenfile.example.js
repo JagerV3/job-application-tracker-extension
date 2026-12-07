@@ -1,0 +1,3 @@
+export const API_URL = "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL";
+
+export const API_TOKEN = "YOUR_PRIVATE_API_TOKEN";

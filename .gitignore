@@ -1,0 +1,20 @@
+# Private configuration
+tokenfile.js
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
