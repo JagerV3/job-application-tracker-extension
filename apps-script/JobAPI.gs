@@ -1,5 +1,8 @@
 const JOB_API_CONFIG = {
-  SPREADSHEET_ID: "16ulj6plXgRFgG5mngLMVyrRgdQGCdg7tlIJ16qXauBk",
+  SPREADSHEET_ID: PropertiesService
+    .getScriptProperties()
+    .getProperty("SPREADSHEET_ID"),
+
   SHEET_ID: 0,
   START_ROW: 384,
   DEFAULT_STATUS: "Applied"
